@@ -1,5 +1,7 @@
 # GG Stack
 
+[![skills.sh](https://skills.sh/b/lilienblum/skills)](https://skills.sh/lilienblum/skills)
+
 Agent skills for shipping and sweeping code. Each one does the annoying part and shows its receipts.
 
 - **GG Ship** — takes a feature from idea to tested, reviewed code. You set the outcome; it picks the approach, tests its assumptions, and only interrupts for the product calls that are actually yours.
