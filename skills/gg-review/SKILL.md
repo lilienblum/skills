@@ -31,4 +31,4 @@ Lead with the issue that most affects the decision to merge. Use one compact bul
 
 Separate confirmed findings from questions whose answers would change the verdict. If there are no actionable findings, say so and name any unverified path that could materially change that assessment. Omit praise, style nits, and a file-by-file retelling.
 
-For repeat reviews, check the latest diff, verify previous findings against the current code, and inspect changes made to address them. A standalone review returns findings in chat. Under GG Ship or GG Sweep, return confirmed findings to the implementation step. Post a PR review or edit the working tree when the user asks for that action.
+For repeat reviews, check the latest diff, verify previous findings against the current code, and inspect changes made to address them. A standalone review returns findings in chat. Under GG Ship, GG Sweep, or GG PR Babysit, return confirmed findings to GG Execute. Post a PR review or edit the working tree when the user asks for that action.

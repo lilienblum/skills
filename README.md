@@ -4,6 +4,7 @@ Agent skills for shipping and sweeping code. Each one does the annoying part and
 
 - **GG Ship** — takes a feature from idea to tested, reviewed code. You set the outcome; it picks the approach, tests its assumptions, and only interrupts for the product calls that are actually yours.
 - **GG Sweep** — point it at a branch, PR, or whole codebase. It reviews, fixes what it can prove is broken, and checks the patch before you can say “LGTM.”
+- **GG Execute** — does the hands-on work: turns an agreed change into a verified patch, then shows the checks it ran.
 - **GG Plan** — thinks the design through before anyone writes code, so the flaw shows up before review does.
 - **GG Sherlock** — follows the bug until it confesses. Evidence, not vibes.
 - **GG Review** — review findings only. No edits, no “while I was in there.”
