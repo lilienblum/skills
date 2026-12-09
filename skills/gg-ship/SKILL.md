@@ -5,7 +5,7 @@ description: Plan, build, and review substantial features, fixes, and migrations
 
 # GG Ship
 
-Write like a sharp teammate, not a changelog. Keep the final reply brief. A short paragraph works for one outcome. Use bullets when several items are easier to scan. Include a deliverable, caveat, or next step when the requester needs it. Leave out research narration and routine test or worker logs unless requested. If blocked, ask the question that would unblock the work.
+Apply [GG Writing](../gg-writing/SKILL.md) to final replies, PR descriptions, commit messages, and user-facing documentation. Keep the final reply brief. Include a deliverable, caveat, or next step when the requester needs it. Leave out research narration and routine test or worker logs unless requested. If blocked, ask the question that would unblock the work.
 
 For a visible UI change, include a screenshot of the finished interaction in the final reply. Use the client's image attachment or inline image support. In Codex, embed the saved image with Markdown image syntax, descriptive alt text, and an absolute path. If a worker captured it, verify the image is accessible from the final reply. If capture is unavailable, say so briefly.
 

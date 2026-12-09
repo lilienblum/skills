@@ -7,6 +7,8 @@ description: Base engineering guidelines for safety, performance, and maintainab
 
 The base layer for GG Stack, adapted from [TigerBeetle's TigerStyle](https://tigerstyle.dev/) and [NASA's Power of Ten Rules](https://spinroot.com/gerard/pdf/P10.pdf). Apply them while writing and reviewing code, not after. Safety comes first, then performance, then the experience of the people who own the code.
 
+Use [GG Writing](../gg-writing/SKILL.md) for documentation, review comments, and other collaborator-facing prose.
+
 ## Bound the work
 
 Put a limit on everything: loops, queues, buffers, retries, concurrency, and time. Bound what a single request or tick can do. Prefer fixed intervals and batching over reacting to each external event; that keeps control flow yours and bounds latency and work per period. Avoid recursion and unbounded retries. When a loop cannot terminate by construction, assert that it cannot.

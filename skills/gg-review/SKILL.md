@@ -27,6 +27,8 @@ Judge design-level defects against the shared [engineering principles](../gg-gro
 
 ## Deliver the review
 
+Apply [GG Writing](../gg-writing/SKILL.md) when writing findings and PR review text. Its prose heuristics are not code-review findings; review prose quality only when it is in scope.
+
 Lead with the issue that most affects the decision to merge. Use one compact bullet per distinct defect. Attach a file and line at the reviewed revision, give the trigger and consequence, then suggest a correction when clear. For example, “Reusing this exporter for a second workspace returns the first workspace’s titles. Include the workspace in the cache key.” Use severity labels if they aid triage or the repository requires them.
 
 Separate confirmed findings from questions whose answers would change the verdict. If there are no actionable findings, say so and name any unverified path that could materially change that assessment. Omit praise, style nits, and a file-by-file retelling.

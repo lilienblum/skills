@@ -42,4 +42,6 @@ When a request combines several features, find the smallest version that gives t
 
 Finish when the builder can act on every requirement. For a change spanning several consumers or releases, walk from the starting state to the last supported state. For each step, name what must already be true, which caller or stored representation changes, and an observation that would let the next step begin. Check the sequence against a concrete old client or record. An assumption about what old clients do can disqualify an otherwise attractive design.
 
+Apply [GG Writing](../gg-writing/SKILL.md) to standalone plans, collaborative design responses, and requested specs.
+
 Hand the lead the accepted design, the ordered pieces, and how each requested outcome will be checked. Mark which pieces can proceed independently and what still belongs to the lead. Keep it internal during a build. For a standalone planning request, return the plan in chat and end there. Write a separate spec only when requested or when the project requires one.

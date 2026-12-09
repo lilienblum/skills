@@ -12,6 +12,7 @@ Agent skills for shipping and sweeping code. Each one does the annoying part and
 - **GG Review** — review findings only. No edits, no “while I was in there.”
 - **GG PR Babysit** — stays on the PR through CI, conflicts, and comments until it’s actually mergeable.
 - **GG Ground Rules** — safety first, then performance, then maintainability. The boring stuff that keeps the rest honest.
+- **GG Writing** — shared prose guidance: concrete details, natural sentences, no chatbot filler, and room for a well-timed gag.
 
 ## How GG Stack earns trust
 

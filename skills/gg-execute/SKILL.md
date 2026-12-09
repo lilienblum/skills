@@ -38,4 +38,6 @@ Trace one example through the system before choosing which layer to edit, then u
 
 ## Hand back
 
+Apply [GG Writing](../gg-writing/SKILL.md) to documentation and comments you add or edit, commit or PR text, and the handback itself.
+
 Report the changed paths, the checks you actually ran with their observed results, any product decision left open, and any path you could not verify. Keep test logs and research narration out unless they are the evidence. Leave the change in the working tree unless the caller asked for a commit, push, or PR. If the same failure recurs with no new observation, stop and report the gap rather than looping.

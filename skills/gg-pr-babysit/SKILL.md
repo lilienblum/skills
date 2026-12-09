@@ -9,6 +9,8 @@ Own each target PR until nothing remains for the author or a contributor to do. 
 
 Never merge, close, or approve a PR, and never dismiss a review, unless the user explicitly asks for that specific PR. Pushing fixes, resolving conflicts, and replying on threads are in scope. If the user asks only for status, inspect and report without pushing.
 
+Apply [GG Writing](../gg-writing/SKILL.md) to PR comments, review replies, and status reports.
+
 ## Establish the targets
 
 - Resolve the link, number, branch, or PR mentioned in the request. For a stack, order the PRs from the base upward by their base and head chain. For several unrelated PRs, keep a status per PR.
